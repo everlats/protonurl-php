@@ -1,0 +1,11 @@
+{
+    "status": "success",
+    "data": {
+        "version": 2,
+        "url": "bfbc58a32b5a2fbeb18282a7944f0a56d626b0b6921408f2d35f950bdeb147dd",
+        "hash": "57837d70babaa970d2f65bc78a88db497316cb20ff2f4724983c86d1623367a9",
+        "deleted_at": "2026-03-13 11:35:00",
+        "reason": "expired",
+        "signature": "MEUCIEN2lbCJ3uuG\/\/\/Q1TWGjXbjUUjO7If5iOv5nkFpwa7IAiEA23\/cDclK6YuEx\/qzoQTHLXeNWug55TYnUgznz\/S\/nYU="
+    }
+}
